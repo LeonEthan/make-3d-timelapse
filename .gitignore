@@ -1,0 +1,9 @@
+# Local working files
+.DS_Store
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+.venv/
+.film-env/
+night-market/
+season-demo/

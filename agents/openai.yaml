@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维延时短片制作"
+  short_description: "根据自选场景设计电影感延时分镜，完成调研、三维动画、配乐和验片"
+  default_prompt: "请用 $make-3d-timelapse，根据我选的场景设计原创延时短片。保留微距开场、空间展开、转折、关键动作和全景收束的节奏，自主完成调研、三维制作、配乐与验片。"
