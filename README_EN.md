@@ -4,9 +4,15 @@
 
 Give Codex a scene and a change you want the viewer to see. Start from a sentence, an existing Blender scene, a shot list or a frame sequence.
 
-![Four frames from the procedural demo showing a seedling, a bud, a flower and a field of sunflowers](docs/season.jpg)
+## Demo · Leifeng Pagoda
 
-*The included 24-second example runs at 24 fps. Its geometry, cameras and stereo score are generated locally.*
+**[Watch on X](https://x.com/Leon920717/status/2132697082670809579) · [Watch on Xiaohongshu](https://www.xiaohongshu.com/explore/6b20c5ca000000000f029fd6?xsec_token=YBaXXgumHtn6MhWGZCLS5-3IodKFearCbAvAfj4m7lVs4=&xsec_source=pc_creatormng)** · [Shot breakdown in Chinese](references/demo.md)
+
+[![Four frames from Leifeng Pagoda showing the original seven-storey tower, a bell at sunset, the collapse in 1924 and the rebuilt pagoda at night. Click to watch on X.](references/leifeng-pagoda.jpg)](https://x.com/Leon920717/status/2132697082670809579)
+
+The builders lower a stone into place. A thousand years later, archaeologists lift it out. Those two movements frame the story of Leifeng Pagoda on Hangzhou’s West Lake.
+
+*2 minutes · 4K master · 24 fps · Original score “Evening Bell”*
 
 ## Install
 
@@ -20,6 +26,8 @@ python3 "$HOME/.codex/skills/make-3d-timelapse/scripts/film.py" doctor
 Use Python 3.9 or later. The 3D workflow uses Blender. Encoding and verification use FFmpeg and ffprobe. Optional text overlays need Pillow and a font containing the required glyphs. Set `BLENDER_BIN`, `FFMPEG_BIN` or `FFPROBE_BIN` if a program is outside your `PATH`.
 
 ## Try a prompt in a new Codex session
+
+> $make-3d-timelapse Use the pacing of the demo to show a day at a theatre in 30 seconds. From backstage, watch the curtain rise on empty seats at rehearsal and fall to a full house at night. Let a single bell break the silence before the show.
 
 > $make-3d-timelapse Show an empty street becoming a bustling night market in 30 seconds. Start close on a vendor switching on a light, then pull back to reveal the whole street. Deliver a vertical MP4 with original music and the editable Blender scene.
 
@@ -39,7 +47,7 @@ python3 "$F" plan night-market --beats
 
 The `init` command creates a project and a draft timeline. Only `--demo` adds the sunflower modelling script.
 
-## Render the included example
+## Test your setup with the sunflower scene
 
 Run the commands from a writable workspace. Use a new project directory and a fresh background Blender process.
 

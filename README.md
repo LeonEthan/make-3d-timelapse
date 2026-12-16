@@ -4,9 +4,15 @@
 
 给 Codex 一个场景，让它把时间的变化拍成一部三维短片。你可以从一句话开始，也可以交给它现成的 Blender 模型、分镜或连续帧。
 
-![示例《向阳的一季》的四个镜头，从子叶出土、花苞成形、花盘展开到花田全景](docs/season.jpg)
+## Demo · 雷峰塔
 
-*《向阳的一季》· 内置虚构示例 · 24 秒 · 24 fps。模型、相机轨迹和声音均可在本地生成。*
+**[在小红书观看](https://www.xiaohongshu.com/explore/6b20c5ca000000000f029fd6?xsec_token=YBaXXgumHtn6MhWGZCLS5-3IodKFearCbAvAfj4m7lVs4=&xsec_source=pc_creatormng) · [在 X 观看](https://x.com/Leon920717/status/2132697082670809579)** · [镜头拆解与改编](references/demo.md)
+
+[![《雷峰塔》正片截图，依次为吴越七层塔、夕照中的檐铃、1924 年砖塔倒塌和今日西湖夜景。点击前往小红书观看。](references/leifeng-pagoda.jpg)](https://www.xiaohongshu.com/explore/6b20c5ca000000000f029fd6?xsec_token=YBaXXgumHtn6MhWGZCLS5-3IodKFearCbAvAfj4m7lVs4=&xsec_source=pc_creatormng)
+
+吴越工匠放下镇塔石，千年后，考古人员把它重新吊起。一落一起，串起雷峰塔从初建到重生的故事。
+
+*2 分钟 · 4K 母版 · 24 fps · 原创配乐《暮钟》*
 
 ## 安装
 
@@ -53,7 +59,7 @@ python3 "$F" init night-market --title "夜市开张" --arc event --size 1080x19
 python3 "$F" plan night-market --beats
 ```
 
-项目中的 `film.json` 统一管理时间线，`sources.csv` 记录资料与素材，`review.csv` 记录对照试验和修正。想跑通一遍完整流程，可跟随 [本地演示与命令](references/toolkit.md) 生成一部带声音的花田短片。
+项目中的 `film.json` 统一管理时间线，`sources.csv` 记录资料与素材，`review.csv` 记录对照试验和修正。想先验证本机环境，可跟随 [本地试跑指南](references/toolkit.md#从零试跑的虚构示例) 生成一部带声音的花田短片。
 
 ## 制作手册
 
